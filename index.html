@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Archana Murali — Portfolio</title>
+    <meta name="description" content="Portfolio of Archana Murali — BCA student, web & mobile developer, and researcher." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <nav class="nav" aria-label="Primary navigation">
+      <div class="nav__inner">
+        <a class="nav__logo" href="#home">AM</a>
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav__menu" id="nav-menu">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact" class="nav__cta">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main id="main">
+      <section class="hero" id="home" aria-label="Introduction">
+        <div class="hero__glow" aria-hidden="true"></div>
+        <div class="container hero__content">
+          <p class="hero__eyebrow">Software Student · Bengaluru</p>
+          <h1 class="hero__title">
+            Hi, I'm <em>Archana Murali</em>
+          </h1>
+          <p class="hero__lead">
+            I build thoughtful web and mobile experiences — from personalized learning platforms
+            to student-focused apps — and explore how technology shapes the way we live and learn.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#projects">View my work</a>
+            <a class="btn btn--ghost" href="https://www.linkedin.com/in/archana-murali-246224299/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </div>
+        </div>
+        <a class="hero__scroll" href="#about" aria-label="Scroll to about section">
+          <span>Scroll</span>
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M10 4v12M4 12l6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </section>
+
+      <section class="section" id="about" aria-labelledby="about-title">
+        <div class="container">
+          <header class="section__header">
+            <span class="section__number">01</span>
+            <h2 class="section__title" id="about-title">About</h2>
+          </header>
+          <div class="about">
+            <p class="about__text">
+              Enthusiastic and detail-oriented BCA student with a strong foundation in computer science principles,
+              programming, and software development. Skilled in languages like Java, Python, and C++, with hands-on
+              experience in web development, database management, and basic networking concepts.
+            </p>
+            <p class="about__text">
+              I'm eager to apply academic knowledge to real-world projects and contribute effectively in a tech-driven
+              environment — a quick learner with strong problem-solving abilities, excellent communication skills, and
+              a passion for continuous learning in the ever-evolving IT industry.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="projects" aria-labelledby="projects-title">
+        <div class="container">
+          <header class="section__header">
+            <span class="section__number">02</span>
+            <h2 class="section__title" id="projects-title">Projects</h2>
+          </header>
+          <div class="projects">
+            <article class="project-card">
+              <div class="project-card__icon" aria-hidden="true">📚</div>
+              <div class="project-card__body">
+                <span class="project-card__category">Web Development</span>
+                <h3 class="project-card__title">TailorLearn</h3>
+                <p class="project-card__desc">
+                  An intelligent personalized learning platform that adapts courses, progress tracking, and learning
+                  experiences to individual user styles, pace, and goals.
+                </p>
+                <ul class="project-card__stack" aria-label="Technologies used">
+                  <li>React</li>
+                  <li>Tailwind CSS</li>
+                  <li>Supabase</li>
+                  <li>Vite</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-card__icon" aria-hidden="true">🏠</div>
+              <div class="project-card__body">
+                <span class="project-card__category">App Development</span>
+                <h3 class="project-card__title">StayMates</h3>
+                <p class="project-card__desc">
+                  A student-focused rental property and roommate finder Android app that helps students find rentals,
+                  compatible roommates, chat, and manage shared living needs.
+                </p>
+                <ul class="project-card__stack" aria-label="Technologies used">
+                  <li>Kotlin</li>
+                  <li>Jetpack Compose</li>
+                  <li>MVVM</li>
+                  <li>Supabase</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="project-card project-card--research">
+              <div class="project-card__icon" aria-hidden="true">📄</div>
+              <div class="project-card__body">
+                <span class="project-card__category">Research</span>
+                <h3 class="project-card__title">The Psychology of Scrolling</h3>
+                <p class="project-card__desc">
+                  A study on how continuous digital browsing becomes habit-forming through endless content and
+                  personalized recommendations — and its effects on attention, well-being, sleep, and productivity.
+                </p>
+                <a class="project-card__link" href="https://www.ijsred.com/volume9/issue2/paper-details/IJSRED-V9I2P222.html" target="_blank" rel="noopener noreferrer">
+                  Read published paper →
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="skills" aria-labelledby="skills-title">
+        <div class="container">
+          <header class="section__header">
+            <span class="section__number">03</span>
+            <h2 class="section__title" id="skills-title">Skills</h2>
+          </header>
+          <div class="skills-grid">
+            <div class="skills-block">
+              <h3 class="skills-block__label">Professional</h3>
+              <ul class="skills-block__list">
+                <li>Team Building</li>
+                <li>Problem-Solving</li>
+                <li>Decision Making</li>
+                <li>Conflict Resolution</li>
+                <li>Effective Communication</li>
+                <li>Public Relations</li>
+              </ul>
+            </div>
+            <div class="skills-block">
+              <h3 class="skills-block__label">Technical</h3>
+              <p class="skills-block__intro">Programming &amp; development</p>
+              <ul class="skills-block__tags">
+                <li>C</li>
+                <li>C++</li>
+                <li>Python</li>
+                <li>Java</li>
+                <li>JavaScript</li>
+                <li>PHP</li>
+                <li>HTML</li>
+                <li>MySQL</li>
+                <li>Web Development</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="education" aria-labelledby="education-title">
+        <div class="container">
+          <header class="section__header">
+            <span class="section__number">04</span>
+            <h2 class="section__title" id="education-title">Education &amp; Certifications</h2>
+          </header>
+          <div class="edu-grid">
+            <article class="edu-card">
+              <p class="edu-card__date">2023 — 2026</p>
+              <h3 class="edu-card__title">Bachelor of Computer Applications</h3>
+              <p class="edu-card__org">JAIN Deemed-to-be University</p>
+            </article>
+            <div class="certs">
+              <h3 class="certs__title">Certifications</h3>
+              <ul class="certs__list">
+                <li>GitHub Foundations Certification</li>
+                <li>Getting Started as a Java Developer</li>
+                <li>Getting Started with Python</li>
+                <li>Advanced Skills in HTML</li>
+                <li>Cyber Security from LaunchED</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--contact" id="contact" aria-labelledby="contact-title">
+        <div class="container">
+          <header class="section__header section__header--center">
+            <span class="section__number">05</span>
+            <h2 class="section__title" id="contact-title">Let's connect</h2>
+            <p class="section__subtitle">Open to internships, collaborations, and new opportunities.</p>
+          </header>
+          <div class="contact-cards">
+            <a class="contact-card" href="mailto:muraliarchana3@gmail.com">
+              <span class="contact-card__label">Email</span>
+              <span class="contact-card__value">muraliarchana3@gmail.com</span>
+            </a>
+            <a class="contact-card" href="https://www.linkedin.com/in/archana-murali-246224299/" target="_blank" rel="noopener noreferrer">
+              <span class="contact-card__label">LinkedIn</span>
+              <span class="contact-card__value">archana-murali-246224299</span>
+            </a>
+            <div class="contact-card contact-card--static">
+              <span class="contact-card__label">Location</span>
+              <span class="contact-card__value">Bengaluru, Karnataka</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p>&copy; <span id="year"></span> Archana Murali</p>
+        <p class="footer__note">Built with HTML, CSS &amp; a lot of curiosity.</p>
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
